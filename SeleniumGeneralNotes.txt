@@ -1,0 +1,28 @@
+Section 7
+============
+
+https://rahulshettyacademy.com/dropdownsPractise/
+https://rahulshettyacademy.com/AutomationPractice/
+https://rahulshettyacademy.com/angularpractice/
+
+With new version {Selenium Version 4.6.0} writing below step is optional
+System.setProperty("webdriver.chrome.driver", "resources/chromedriver.exe");
+
+//SeleniumManager
+Elements the headace of downloading the chromdriver
+
+Handling Static Dropdowns
+Handling Dynamic Dropdowns
+Handling Checkboxes
+Handling Text Buttons
+Handling Alerts-Java Popups
+
+68
+
+
+
+
+
+
+
+
